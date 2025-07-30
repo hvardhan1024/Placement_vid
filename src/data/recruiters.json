@@ -1,0 +1,52 @@
+{
+  "companies": [
+    {
+      "name": "Microsoft",
+      "logo": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='80' height='40'><rect width='80' height='40' fill='%230078d4'/><text x='40' y='25' text-anchor='middle' fill='white' font-size='8' font-weight='bold'>MSFT</text></svg>"
+    },
+    {
+      "name": "Google",
+      "logo": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='80' height='40'><rect width='80' height='40' fill='%234285f4'/><text x='40' y='25' text-anchor='middle' fill='white' font-size='8' font-weight='bold'>GOOGL</text></svg>"
+    },
+    {
+      "name": "Amazon",
+      "logo": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='80' height='40'><rect width='80' height='40' fill='%23ff9900'/><text x='40' y='25' text-anchor='middle' fill='white' font-size='8' font-weight='bold'>AMZN</text></svg>"
+    },
+    {
+      "name": "TCS",
+      "logo": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='80' height='40'><rect width='80' height='40' fill='%23150056'/><text x='40' y='25' text-anchor='middle' fill='white' font-size='10' font-weight='bold'>TCS</text></svg>"
+    },
+    {
+      "name": "Infosys",
+      "logo": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='80' height='40'><rect width='80' height='40' fill='%2300b4d8'/><text x='40' y='25' text-anchor='middle' fill='white' font-size='8' font-weight='bold'>INFY</text></svg>"
+    },
+    {
+      "name": "Wipro",
+      "logo": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='80' height='40'><rect width='80' height='40' fill='%23f39c12'/><text x='40' y='25' text-anchor='middle' fill='white' font-size='8' font-weight='bold'>WIPRO</text></svg>"
+    },
+    {
+      "name": "Accenture",
+      "logo": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='80' height='40'><rect width='80' height='40' fill='%23a100ff'/><text x='40' y='25' text-anchor='middle' fill='white' font-size='8' font-weight='bold'>ACC</text></svg>"
+    },
+    {
+      "name": "IBM",
+      "logo": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='80' height='40'><rect width='80' height='40' fill='%23054ada'/><text x='40' y='25' text-anchor='middle' fill='white' font-size='10' font-weight='bold'>IBM</text></svg>"
+    },
+    {
+      "name": "Oracle",
+      "logo": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='80' height='40'><rect width='80' height='40' fill='%23f80000'/><text x='40' y='25' text-anchor='middle' fill='white' font-size='8' font-weight='bold'>ORCL</text></svg>"
+    },
+    {
+      "name": "Cognizant",
+      "logo": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='80' height='40'><rect width='80' height='40' fill='%23005eb8'/><text x='40' y='25' text-anchor='middle' fill='white' font-size='8' font-weight='bold'>CTS</text></svg>"
+    },
+    {
+      "name": "HCL",
+      "logo": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='80' height='40'><rect width='80' height='40' fill='%2300a9e0'/><text x='40' y='25' text-anchor='middle' fill='white' font-size='10' font-weight='bold'>HCL</text></svg>"
+    },
+    {
+      "name": "Capgemini",
+      "logo": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='80' height='40'><rect width='80' height='40' fill='%230070ad'/><text x='40' y='25' text-anchor='middle' fill='white' font-size='8' font-weight='bold'>CAP</text></svg>"
+    }
+  ]
+}

@@ -1,9 +1,9 @@
+// src/Root.jsx
 import React from 'react';
-import { Composition } from 'remotion';
+import { Composition, registerRoot } from 'remotion';
 import { SLIDE_DURATIONS } from './utils/constants';
 import studentsData from './data/students.json';
-
-// Import all slide components
+import Video from './Video';
 import TitleSlide from './components/slides/TitleSlide';
 import StatsSlide from './components/slides/StatsSlide';
 import RecruitersSlide from './components/slides/RecruitersSlide';
@@ -11,15 +11,16 @@ import InternationalSlide from './components/slides/InternationalSlide';
 import TopOffersSlide from './components/slides/TopOffersSlide';
 import StudentShowcase from './components/slides/StudentShowcase';
 
-// Calculate total duration based on content
+/**
+ * Calculate total duration of the video in frames
+ * @returns {number} Total duration in frames
+ */
 const calculateTotalDuration = () => {
   const allStudents = studentsData.all_students;
   const studentsPerSlide = 2;
   const studentSlides = Math.ceil(allStudents.length / studentsPerSlide);
-  
-  // Add interlude slides (Stats and Recruiters) every 10 students
   const interludeSlides = Math.floor(allStudents.length / 10) * 2;
-  
+
   return (
     SLIDE_DURATIONS.TITLE +
     SLIDE_DURATIONS.STATS +
@@ -32,36 +33,22 @@ const calculateTotalDuration = () => {
 };
 
 /**
- * Main video composition component
+ * Root component for Remotion video rendering
+ * @returns {JSX.Element} Composition components for rendering
  */
-const MainComposition = () => {
-  return (
-    <>
-      {/* Title Slide */}
-      <TitleSlide />
-      
-      {/* You can add logic here to sequence all slides with proper timing */}
-      {/* This is a simplified version - in a full implementation, 
-          you would use Sequence components to control timing */}
-    </>
-  );
-};
-
-export const RemotionRoot = () => {
+const RemotionRoot = () => {
   const totalDuration = calculateTotalDuration();
-  
+
   return (
     <>
       <Composition
         id="MCAPlacementShowcase"
-        component={MainComposition}
+        component={Video}
         durationInFrames={totalDuration}
         fps={30}
         width={1920}
         height={1080}
       />
-      
-      {/* Individual slide compositions for testing */}
       <Composition
         id="TitleSlide"
         component={TitleSlide}
@@ -70,7 +57,6 @@ export const RemotionRoot = () => {
         width={1920}
         height={1080}
       />
-      
       <Composition
         id="StatsSlide"
         component={StatsSlide}
@@ -79,7 +65,6 @@ export const RemotionRoot = () => {
         width={1920}
         height={1080}
       />
-      
       <Composition
         id="RecruitersSlide"
         component={RecruitersSlide}
@@ -88,7 +73,6 @@ export const RemotionRoot = () => {
         width={1920}
         height={1080}
       />
-      
       <Composition
         id="InternationalSlide"
         component={InternationalSlide}
@@ -97,7 +81,6 @@ export const RemotionRoot = () => {
         width={1920}
         height={1080}
       />
-      
       <Composition
         id="TopOffersSlide"
         component={TopOffersSlide}
@@ -106,7 +89,6 @@ export const RemotionRoot = () => {
         width={1920}
         height={1080}
       />
-      
       <Composition
         id="StudentShowcase"
         component={() => <StudentShowcase startIndex={0} />}
@@ -118,3 +100,5 @@ export const RemotionRoot = () => {
     </>
   );
 };
+
+registerRoot(RemotionRoot);

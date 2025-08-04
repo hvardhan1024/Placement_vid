@@ -14,7 +14,7 @@
       "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100'><circle cx='50' cy='50' r='45' fill='%2300b4d8'/><circle cx='50' cy='40' r='15' fill='white'/><path d='M25 75 Q50 65 75 75' stroke='white' stroke-width='8' fill='none'/></svg>"
     },
     {
-      "name": "Priya Patel", 
+      "name": "Priya Patel",
       "package": "28 LPA",
       "batch": "2023-25",
       "country": "Canada",
@@ -31,7 +31,7 @@
   "top_offers": [
     {
       "name": "Rahul Krishnan",
-      "package": "25 LPA", 
+      "package": "25 LPA",
       "company": "Microsoft",
       "batch": "2023-25",
       "rank": 1,
@@ -40,7 +40,7 @@
     {
       "name": "Sneha Reddy",
       "package": "22 LPA",
-      "company": "Google", 
+      "company": "Google",
       "batch": "2023-25",
       "rank": 2,
       "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100'><circle cx='50' cy='50' r='45' fill='%23c0c0c0'/><circle cx='50' cy='40' r='15' fill='white'/><path d='M25 75 Q50 65 75 75' stroke='white' stroke-width='8' fill='none'/></svg>"
@@ -49,107 +49,347 @@
       "name": "Aditya Singh",
       "package": "20 LPA",
       "company": "Amazon",
-      "batch": "2023-25", 
+      "batch": "2023-25",
       "rank": 3,
       "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100'><circle cx='50' cy='50' r='45' fill='%23cd7f32'/><circle cx='50' cy='40' r='15' fill='white'/><path d='M25 75 Q50 65 75 75' stroke='white' stroke-width='8' fill='none'/></svg>"
     }
   ],
   "all_students": [
     {
+      "usn": "1RV23MC002",
+      "name": "AFSHA ANJUM",
+      "company": "MATHCO",
+      "package": "8.5 LPA",
+      "batch": "2023-25",
+      "image_path": "/images/1RV23MC002.jpg"
+    },
+    {
+      "usn": "1RV23MC010",
+      "name": "ANIKETH S",
+      "company": "MATHCO",
+      "package": "8.5 LPA",
+      "batch": "2023-25",
+      "image_path": "/images/1RV23MC010.jpg"
+    },
+    {
       "usn": "1RV23MC015",
-      "name": "APARNA G HEGDE", 
+      "name": "APARNA G HEGDE",
       "company": "TCS (NINJA)",
       "package": "3.5 LPA",
       "batch": "2023-25",
-      "image_path": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100'><circle cx='50' cy='50' r='45' fill='%234A90E2'/><circle cx='50' cy='40' r='15' fill='white'/><path d='M25 75 Q50 65 75 75' stroke='white' stroke-width='8' fill='none'/></svg>"
+      "image_path": "/images/1RV23MC015.jpg"
     },
     {
-      "usn": "1RV23MC016",
-      "name": "BHARATH KUMAR S",
-      "company": "INFOSYS",
-      "package": "4.2 LPA", 
+      "usn": "1RV23MC015",
+      "name": "APARNA G HEGDE",
+      "company": "SECPOD",
+      "package": "24k",
       "batch": "2023-25",
-      "image_path": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100'><circle cx='50' cy='50' r='45' fill='%2300b4d8'/><circle cx='50' cy='40' r='15' fill='white'/><path d='M25 75 Q50 65 75 75' stroke='white' stroke-width='8' fill='none'/></svg>"
-    },
-    {
-      "usn": "1RV23MC017",
-      "name": "CHAITANYA RAO",
-      "company": "WIPRO",
-      "package": "4.5 LPA",
-      "batch": "2023-25",
-      "image_path": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100'><circle cx='50' cy='50' r='45' fill='%23e74c3c'/><circle cx='50' cy='40' r='15' fill='white'/><path d='M25 75 Q50 65 75 75' stroke='white' stroke-width='8' fill='none'/></svg>"
-    },
-    {
-      "usn": "1RV23MC018",
-      "name": "DEEPIKA NAIR",
-      "company": "ACCENTURE",
-      "package": "5.0 LPA",
-      "batch": "2023-25",
-      "image_path": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100'><circle cx='50' cy='50' r='45' fill='%2327ae60'/><circle cx='50' cy='40' r='15' fill='white'/><path d='M25 75 Q50 65 75 75' stroke='white' stroke-width='8' fill='none'/></svg>"
+      "image_path": "/images/1RV23MC015.jpg"
     },
     {
       "usn": "1RV23MC019",
-      "name": "GANESH IYER",
-      "company": "IBM",
-      "package": "6.5 LPA",
+      "name": "BALARAJ N",
+      "company": "APPLIED MATERIALS",
+      "package": "7.5 LPA",
       "batch": "2023-25",
-      "image_path": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100'><circle cx='50' cy='50' r='45' fill='%23f39c12'/><circle cx='50' cy='40' r='15' fill='white'/><path d='M25 75 Q50 65 75 75' stroke='white' stroke-width='8' fill='none'/></svg>"
+      "image_path": "/images/1RV23MC019.jpg"
     },
     {
       "usn": "1RV23MC020",
-      "name": "HARITHA KUMARI",
-      "company": "ORACLE",
-      "package": "7.2 LPA",
+      "name": "BALU SHANKAR GAVADE",
+      "company": "TCS (NINJA)",
+      "package": "3.5 LPA",
       "batch": "2023-25",
-      "image_path": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100'><circle cx='50' cy='50' r='45' fill='%239b59b6'/><circle cx='50' cy='40' r='15' fill='white'/><path d='M25 75 Q50 65 75 75' stroke='white' stroke-width='8' fill='none'/></svg>"
+      "image_path": "/images/1RV23MC020.jpg"
     },
     {
       "usn": "1RV23MC021",
-      "name": "ISHAAN JOSHI",
-      "company": "COGNIZANT",
-      "package": "4.8 LPA",
+      "name": "BASAVARAJ D HAROMUCHADI",
+      "company": "FRACTAL ANALYTICS",
+      "package": "7.4 LPA",
       "batch": "2023-25",
-      "image_path": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100'><circle cx='50' cy='50' r='45' fill='%2334495e'/><circle cx='50' cy='40' r='15' fill='white'/><path d='M25 75 Q50 65 75 75' stroke='white' stroke-width='8' fill='none'/></svg>"
+      "image_path": "/images/1RV23MC021.jpg"
     },
     {
-      "usn": "1RV23MC022",
-      "name": "KAVYA MENON",
-      "company": "HCL",
-      "package": "5.5 LPA",
+      "usn": "1RV23MC027",
+      "name": "D S NETHRAVATHI",
+      "company": "IRON MOUNTAIN",
+      "package": "30k",
       "batch": "2023-25",
-      "image_path": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100'><circle cx='50' cy='50' r='45' fill='%231abc9c'/><circle cx='50' cy='40' r='15' fill='white'/><path d='M25 75 Q50 65 75 75' stroke='white' stroke-width='8' fill='none'/></svg>"
+      "image_path": "/images/1RV23MC027.jpg"
     },
     {
-      "usn": "1RV23MC023",
-      "name": "LAKSHMIPATHY R",
-      "company": "CAPGEMINI",
-      "package": "6.8 LPA",
+      "usn": "1RV23MC028",
+      "name": "DAIVEEK K J",
+      "company": "EMPHASIS",
+      "package": "6 LPA",
       "batch": "2023-25",
-      "image_path": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100'><circle cx='50' cy='50' r='45' fill='%23e67e22'/><circle cx='50' cy='40' r='15' fill='white'/><path d='M25 75 Q50 65 75 75' stroke='white' stroke-width='8' fill='none'/></svg>"
+      "image_path": "/images/1RV23MC028.jpg"
     },
     {
-      "usn": "1RV23MC024",
-      "name": "MEERA SHAH",
-      "company": "TCS (DIGITAL)",
-      "package": "7.0 LPA",
+      "usn": "1RV23MC029",
+      "name": "DARSHAN T V",
+      "company": "TECHCANOPY",
+      "package": "10k",
       "batch": "2023-25",
-      "image_path": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100'><circle cx='50' cy='50' r='45' fill='%23d35400'/><circle cx='50' cy='40' r='15' fill='white'/><path d='M25 75 Q50 65 75 75' stroke='white' stroke-width='8' fill='none'/></svg>"
+      "image_path": "/images/1RV23MC029.jpg"
     },
     {
-      "usn": "1RV23MC025",
-      "name": "NAVEEN KUMAR P",
-      "company": "INFOSYS",
-      "package": "4.2 LPA",
+      "usn": "1RV23MC032",
+      "name": "DHANARAJ C",
+      "company": "TCS (NINJA)",
+      "package": "3.5 LPA",
       "batch": "2023-25",
-      "image_path": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100'><circle cx='50' cy='50' r='45' fill='%232980b9'/><circle cx='50' cy='40' r='15' fill='white'/><path d='M25 75 Q50 65 75 75' stroke='white' stroke-width='8' fill='none'/></svg>"
+      "image_path": "/images/1RV23MC032.jpg"
     },
     {
-      "usn": "1RV23MC026",
-      "name": "POOJA BHAT",
-      "company": "WIPRO",
+      "usn": "1RV23MC034",
+      "name": "Dhanush C",
+      "company": "WHATFIX",
+      "package": "12.5 LPA",
+      "batch": "2023-25",
+      "image_path": "/images/1RV23MC034.jpg"
+    },
+    {
+      "usn": "1RV23MC035",
+      "name": "DHEERAJ S",
+      "company": "EPSILON",
+      "package": "12 LPA",
+      "batch": "2023-25",
+      "image_path": "/images/1RV23MC035.jpg"
+    },
+    {
+      "usn": "1RV23MC038",
+      "name": "GURUPRASAD SURESH BALEHOSUR",
+      "company": "PROCORE",
+      "package": "13 LPA",
+      "batch": "2023-25",
+      "image_path": "/images/1RV23MC038.jpg"
+    },
+    {
+      "usn": "1RV23MC040",
+      "name": "HARSHA S J",
+      "company": "ZINGHR",
+      "package": "8LPA",
+      "batch": "2023-25",
+      "image_path": "/images/1RV23MC040.jpg"
+    },
+    {
+      "usn": "1RV23MC046",
+      "name": "KIRAN R",
+      "company": "ADECCO",
+      "package": "5.07 LPA",
+      "batch": "2023-25",
+      "image_path": "/images/1RV23MC046.jpg"
+    },
+    {
+      "usn": "1RV23MC048",
+      "name": "LAKSHMISAGAR J M",
+      "company": "EMPHASIS",
+      "package": "6 LPA",
+      "batch": "2023-25",
+      "image_path": "/images/1RV23MC048.jpg"
+    },
+    {
+      "usn": "1RV23MC050",
+      "name": "LOKESHWARI R",
+      "company": "SOCIETE GENERALE",
+      "package": "12 LPA",
+      "batch": "2023-25",
+      "image_path": "/images/1RV23MC050.jpg"
+    },
+    {
+      "usn": "1RV23MC054",
+      "name": "MANOJ D C",
+      "company": "IRON MOUNTAIN",
+      "package": "30k",
+      "batch": "2023-25",
+      "image_path": "/images/1RV23MC054.jpg"
+    },
+    {
+      "usn": "1RV23MC056",
+      "name": "MOHAMMED SADIQ PASHA",
+      "company": "SECPOD",
+      "package": "6 LPA",
+      "batch": "2023-25",
+      "image_path": "/images/1RV23MC056.jpg"
+    },
+    {
+      "usn": "1RV23MC104",
+      "name": "MRUDULA UMESH",
+      "company": "WHATFIX",
+      "package": "35k",
+      "batch": "2023-25",
+      "image_path": "/images/1RV23MC104.jpg"
+    },
+    {
+      "usn": "1RV23MC060",
+      "name": "NAVEEN KUMAR M",
+      "company": "SECPOD",
+      "package": "6 LPA",
+      "batch": "2023-25",
+      "image_path": "/images/1RV23MC060.jpg"
+    },
+    {
+      "usn": "1RV23MC061",
+      "name": "NEHA KUMARI",
+      "company": "IRON MOUNTAIN",
+      "package": "30k",
+      "batch": "2023-25",
+      "image_path": "/images/1RV23MC061.jpg"
+    },
+    {
+      "usn": "1RV23MC062",
+      "name": "NIMRA SADIYA SHAIK KHAJI",
+      "company": "LTI MINDTREE",
+      "package": "4 LPA",
+      "batch": "2023-25",
+      "image_path": "/images/1RV23MC062.jpg"
+    },
+    {
+      "usn": "1RV23MC067",
+      "name": "POORNIMA R S",
+      "company": "ZINGHR",
+      "package": "8 LPA",
+      "batch": "2023-25",
+      "image_path": "/images/1RV23MC067.jpg"
+    },
+    {
+      "usn": "1RV23MC074",
+      "name": "PRIYA M JYOTHI",
+      "company": "SANDVINE",
+      "package": "16.37 LPA",
+      "batch": "2023-25",
+      "image_path": "/images/1RV23MC074.jpg"
+    },
+    {
+      "usn": "1RV23MC077",
+      "name": "PUVANA M R",
+      "company": "IBM",
+      "package": "17 LPA",
+      "batch": "2023-25",
+      "image_path": "/images/1RV23MC077.jpg"
+    },
+    {
+      "usn": "1RV23MC079",
+      "name": "RAJATH KATTI",
+      "company": "SOCIETE GENERALE",
+      "package": "12 LPA",
+      "batch": "2023-25",
+      "image_path": "/images/1RV23MC079.jpg"
+    },
+    {
+      "usn": "1RV23MC081",
+      "name": "RAVIKUMAR M",
+      "company": "APPLIED MATERIALS",
+      "package": "7.5 LPA",
+      "batch": "2023-25",
+      "image_path": "/images/1RV23MC081.jpg"
+    },
+    {
+      "usn": "1RV23MC084",
+      "name": "RISHIKA SINGH",
+      "company": "SOCIETE GENERALE",
+      "package": "12LPA",
+      "batch": "2023-25",
+      "image_path": "/images/1RV23MC084.jpg"
+    },
+    {
+      "usn": "1RV23MC085",
+      "name": "RONAK S DEV",
+      "company": "WHATFIX",
+      "package": "12.5 LPA",
+      "batch": "2023-25",
+      "image_path": "/images/1RV23MC085.jpg"
+    },
+    {
+      "usn": "1RV23MC094",
+      "name": "SHARADDHA R PATTAR",
+      "company": "TCS (NINJA)",
+      "package": "3.5 LPA",
+      "batch": "2023-25",
+      "image_path": "/images/1RV23MC094.jpg"
+    },
+    {
+      "usn": "1RV23MC091",
+      "name": "SHASHANK H HEGDE",
+      "company": "ZINGHR",
+      "package": "8LPA",
+      "batch": "2023-25",
+      "image_path": "/images/1RV23MC091.jpg"
+    },
+    {
+      "usn": "1RV23MC092",
+      "name": "SHASHANKA",
+      "company": "IRON MOUNTAIN",
+      "package": "30k",
+      "batch": "2023-25",
+      "image_path": "/images/1RV23MC092.jpg"
+    },
+    {
+      "usn": "1RV23MC101",
+      "name": "SINDHU MAHABALESHWAR HEGDE",
+      "company": "SOCIETE GENERALE",
+      "package": "12 LPA",
+      "batch": "2023-25",
+      "image_path": "/images/1RV23MC101.jpg"
+    },
+    {
+      "usn": "1RV23MC103",
+      "name": "SOURABH S BANOSHI",
+      "company": "EPSILON",
+      "package": "12 LPA",
+      "batch": "2023-25",
+      "image_path": "/images/1RV23MC103.jpg"
+    },
+    {
+      "usn": "1RV23MC059",
+      "name": "SRILAKSHMI R",
+      "company": "WHATFIX",
+      "package": "35k",
+      "batch": "2023-25",
+      "image_path": "/images/1RV23MC059.jpg"
+    },
+    {
+      "usn": "1RV23MC106",
+      "name": "SUVEER RAMACHANDRA HEGDE",
+      "company": "IRON MOUNTAIN",
+      "package": "30k",
+      "batch": "2023-25",
+      "image_path": "/images/1RV23MC106.jpg"
+    },
+    {
+      "usn": "1RV23MC109",
+      "name": "TRISHA KAMALANATHAN",
+      "company": "IRON MOUNTAIN",
+      "package": "30k",
+      "batch": "2023-25",
+      "image_path": "/images/1RV23MC109.jpg"
+    },
+    {
+      "usn": "1RV23MC114",
+      "name": "VARSHA M",
+      "company": "IBM",
       "package": "4.5 LPA",
       "batch": "2023-25",
-      "image_path": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100'><circle cx='50' cy='50' r='45' fill='%238e44ad'/><circle cx='50' cy='40' r='15' fill='white'/><path d='M25 75 Q50 65 75 75' stroke='white' stroke-width='8' fill='none'/></svg>"
+      "image_path": "/images/1RV23MC114.jpg"
+    },
+    {
+      "usn": "1RV23MC115",
+      "name": "VENKATESH G M",
+      "company": "HASHEDIN",
+      "package": "8.1 LPA",
+      "batch": "2023-25",
+      "image_path": "/images/1RV23MC115.jpg"
+    },
+    {
+      "usn": "1RV23MC116",
+      "name": "VIRAJ",
+      "company": "SECPOD",
+      "package": "6 LPA",
+      "batch": "2023-25",
+      "image_path": "/images/1RV23MC116.jpg"
     }
   ]
 }

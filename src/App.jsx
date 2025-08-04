@@ -1,29 +1,10 @@
-// src/App.jsx
 import React from 'react';
 import { Player } from '@remotion/player';
 import Video from './Video';
 import { SLIDE_DURATIONS } from './utils/constants';
-import studentsData from './data/students.json';
 
-/**
- * Calculate total duration of the video in frames
- * @returns {number} Total duration in frames
- */
 const calculateTotalDuration = () => {
-  const allStudents = studentsData.all_students;
-  const studentsPerSlide = 2;
-  const studentSlides = Math.ceil(allStudents.length / studentsPerSlide);
-  const interludeSlides = Math.floor(allStudents.length / 10) * 2;
-
-  return (
-    SLIDE_DURATIONS.TITLE +
-    SLIDE_DURATIONS.STATS +
-    SLIDE_DURATIONS.RECRUITERS +
-    SLIDE_DURATIONS.INTERNATIONAL +
-    SLIDE_DURATIONS.TOP_OFFERS +
-    (studentSlides * SLIDE_DURATIONS.STUDENT_PAIR) +
-    (interludeSlides * (SLIDE_DURATIONS.STATS + SLIDE_DURATIONS.RECRUITERS))
-  );
+  return SLIDE_DURATIONS.STATS * 4; // 4 slides
 };
 
 function App() {
@@ -40,9 +21,7 @@ function App() {
             Professional Remotion-based video presentation
           </p>
           <div className="mt-4 text-sm text-gray-400">
-            Total Duration: {Math.round(totalDuration / 30)} seconds | Students:{' '}
-            {studentsData.all_students.length} | Companies:{' '}
-            {studentsData.placement_stats.total_companies}
+            Total Duration: {Math.round(totalDuration / 30)} seconds
           </div>
         </div>
 
@@ -66,32 +45,13 @@ function App() {
         </div>
 
         <div className="mt-8 text-center">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-white">
-            <div className="bg-gray-800 p-4 rounded-lg">
-              <div className="text-2xl font-bold text-blue-400">
-                {studentsData.placement_stats.highest_package}
-              </div>
-              <div className="text-sm text-gray-300">Highest Package</div>
-            </div>
-            <div className="bg-gray-800 p-4 rounded-lg">
-              <div className="text-2xl font-bold text-green-400">
-                {studentsData.placement_stats.students_placed}
-              </div>
-              <div className="text-sm text-gray-300">Students Placed</div>
-            </div>
-            <div className="bg-gray-800 p-4 rounded-lg">
-              <div className="text-2xl font-bold text-yellow-400">
-                {studentsData.placement_stats.total_companies}
-              </div>
-              <div className="text-sm text-gray-300">Companies</div>
-            </div>
-            <div className="bg-gray-800 p-4 rounded-lg">
-              <div className="text-2xl font-bold text-purple-400">
-                {studentsData.international_offers.length}
-              </div>
-              <div className="text-sm text-gray-300">International Offers</div>
-            </div>
-          </div>
+          <p className="text-gray-300">
+            To render the video, run{' '}
+            <code className="bg-gray-700 px-2 py-1 rounded">
+              npm run remotion:render
+            </code>{' '}
+            in the terminal.
+          </p>
         </div>
 
         <div className="mt-8 text-center text-gray-400">
